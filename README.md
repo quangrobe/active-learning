@@ -10,6 +10,7 @@ A playbook for learning on the job: when the assistant hits a task it does not k
 4. **Confirm, then try, then verify** — the user confirms before any new method is tried. A new use, permission, or cost needs a fresh confirmation.
 5. **Record what works** — only after the user is satisfied. Each reuse and verified improvement is counted.
 6. **Upgrade only when earned** — after 5 successful uses and 2 verified improvements, the assistant proposes once to turn the method into a standalone skill. Nothing is installed without approval.
+7. **Prune what no longer earns its place** — rules are reviewed regularly (at least monthly): keep, improve, consolidate, or retire. Nothing is removed without the user's approval.
 
 ## Rules
 
